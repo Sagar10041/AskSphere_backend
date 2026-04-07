@@ -1,0 +1,6 @@
+@AskSphere.API_HostAddress = http://localhost:5095
+
+GET {{AskSphere.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
